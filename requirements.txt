@@ -1,0 +1,6 @@
+requests>=2.31.0
+beautifulsoup4>=4.12
+lxml>=5.0
+cloudscraper>=1.2.71
+curl_cffi>=0.6
+matplotlib>=3.8
