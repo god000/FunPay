@@ -5,7 +5,7 @@
 ## Установка (другой компьютер)
 
 ```bash
-git clone <URL-репозитория>
+git clone https://github.com/god000/FunPay.git
 cd FunPay
 python -m venv .venv
 .venv\Scripts\activate          # Windows
